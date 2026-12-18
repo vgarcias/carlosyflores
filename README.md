@@ -42,3 +42,7 @@ required+
 =========
 
 [required+](http://required.ch) is a network of experienced web professionals from Switzerland and Germany. We focus on Interaction Design, Mobile Web, WordPress and some other things.
+
+## Requesting changes
+
+This repository does not accept pull requests. Any change, fix or improvement must be requested through an issue: [Open an issue](https://github.com/vgarcias/carlosyflores/issues/new).
